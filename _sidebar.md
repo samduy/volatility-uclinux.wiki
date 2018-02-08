@@ -1,7 +1,7 @@
 * Background
-  * Volatility
-  * uClinux
-* Anatomy of Volatility
+  * [Volatility](../Volatility)
+  * [uClinux](../uClinux)
+* [Anatomy of Volatility](../Anatomy-of-Volatility)
 * Profile for Volatility
 * uClinux profile for Volatility
   * Challenges
