@@ -16,3 +16,4 @@
   * [Manual memory inspection](../wiki/Manual-memory-inspection)
   * [Volatility Address Spaces](../wiki/Volatility-Address-Spaces)
   * [Build a uClinux kernel](../wiki/Build-a-uClinux-kernel)
+  * [Volatility shell](../wiki/Working-with-Volatility-shell)
