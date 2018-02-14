@@ -46,3 +46,17 @@ $ cp [build_root]/linux/System.map
 $ cd ..
 $ zip uClinux.zip boot/System.map module.dwarf
 ```
+
+## Loading uClinux profile to Volatility
+
+```bash
+$ cd /path/to/volatility
+$ cp /path/to/uClinux_profile.zip plugins/overlays/linux/
+```
+
+### Testing if the profile is loaded properly
+
+```bash
+$ python vol.py --info | grep uClinux
+Volatility Foundation Volatility Framework 2.6
+LinuxuClinux_ARM_VersatilePBARM - A Profile for Linux uClinux_ARM_VersatilePB ARM
