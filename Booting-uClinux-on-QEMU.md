@@ -1,6 +1,6 @@
 ### Booting uClinux with QEMU
 ```bash
-$ qemu-system-arm -M versatilepb -kernel images/zImage --append "console=ttyAMA0,115200" -nographic
+$ qemu-system-arm -M versatilepb -kernel images/zImage -append "console=ttyAMA0,115200" -nographic
 ```
 => Booting log ^^: [boot.log](../blob/master/boot.log)
 
