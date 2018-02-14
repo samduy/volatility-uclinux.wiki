@@ -40,7 +40,7 @@ vendors/ARM/Versatile-PB-noMMU/config.arch
 * Make (with Debug Information enabled: `CONFIG_DEBUG_INFO=y`)
 ```
 $ make modules CONFIG_DEBUG_INFO=y
-$ make -j 16 CONFIG_DEBUG_INFO=y
+$ make CONFIG_DEBUG_INFO=y
 ```
 
 #### Troubleshooting
