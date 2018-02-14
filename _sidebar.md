@@ -18,3 +18,4 @@
   * [Build a uClinux kernel](../wiki/Build-a-uClinux-kernel)
   * [Volatility shell](../wiki/Working-with-Volatility-shell)
   * [Booting-uClinux-on-QEMU](../wiki/Booting-uClinux-on-QEMU)
+  * [Other notes](../wiki/Other-notes)
