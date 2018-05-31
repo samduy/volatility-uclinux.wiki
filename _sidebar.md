@@ -4,7 +4,7 @@
 * [Anatomy of Volatility](../wiki/Anatomy-of-Volatility)
 * [Profile for Volatility](../wiki/Profile-for-Volatility)
 * uClinux profile for Volatility
-  * [Challenges vs. Solutions](../wiki/Challenges)
+  * [Challenges vs. Solutions](../wiki/Challenges-and-Solutions)
 * Results
   * [ARM VersatilePB (QEMU) - Linux 4.4.0-uc0](../wiki/Results-on-ARM-VersatilePB-(QEMU)---Linux-4.4.0-uc0)
   * [W90N745 IP Camera - Linux 2.4.0-uc0](../wiki/Results-on-W90N745-IP-Camera---Linux-2.4.0-uc0)
