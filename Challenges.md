@@ -39,7 +39,6 @@ class UClinuxAddressSpace(arm.ArmAddressSpace):
 #### Challenge
 ![Creating a new profile](./Slide9.PNG)
 
-#### Solution
 Volatility hard-coded some signatures (struct names, symbols names) in its source code. Many are correct with newer Linux version only. (e.g. “init_task” was “init_mm” in order Linux version 2.4.x)
 
 Some are invoked without exception handling, caused the program failed unnecessarily (e.g. “swapper_pg_dir”).
@@ -47,9 +46,33 @@ Some are invoked without exception handling, caused the program failed unnecessa
 ```
 init_task_addr = self.addr_space.profile.get_symbol("init_task")
 ```
+#### Solution
+Debug the program and update all the signatures when necessary.
+
+Update some program logics. (e.g. some value such as DTB can be Zero.)
+
+```
+init_task_addr = self.addr_space.profile.get_symbol("init_task")
+if init_task_addr is None:
+      init_task_addr = self.addr_space.profile.get_symbol("init_mm")
+```
 
 ### Challenge 4: Fixed issues with how plugin works
 
 #### Challenge
+![Creating a new profile](./Slide10.PNG)
+
+Even plugins also hard-coded some signatures (and not inherit from common or base classes): e.g. “init_task”. And “tasks” member of init_task struct was also named differently in older versions of Linux.
 
 #### Solution
+
+Update signatures based on Linux source code analysis.
+
+```
++	if init_mm_flag:
++	    for task in init_task.run_list:
++		yield task
++	else:
++	    for task in init_task.tasks:
++		yield task
+```
