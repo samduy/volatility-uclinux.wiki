@@ -8,9 +8,7 @@
 * Results
   * [ARM VersatilePB (QEMU) - Linux 4.4.0-uc0](../wiki/Results-on-ARM-VersatilePB-(QEMU)---Linux-4.4.0-uc0)
   * [W90N745 IP Camera - Linux 2.4.0-uc0](../wiki/Results-on-W90N745-IP-Camera---Linux-2.4.0-uc0)
-* Conclusion
-  * [Limitation](../wiki/Limitation)
-  * [Future plan](../wiki/Future-plan)
+* Conclusion (../wiki/Conclusions)
 * Advanced topics
   * [Manual memory inspection](../wiki/Manual-memory-inspection)
   * [Volatility Address Spaces](../wiki/Volatility-Address-Spaces)
